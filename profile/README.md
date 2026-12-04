@@ -6,6 +6,7 @@ IncidentHub is a vendor outage monitor and status page aggregator that monitors 
 
 ## Features
 #### Status Page Aggregator
+#### Early Outage Detection
 #### Component Filtering
 #### Real-time Alerts
 #### Alert Fine Tuning
