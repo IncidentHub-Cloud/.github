@@ -26,11 +26,11 @@ IncidentHub is a vendor outage monitor and status page aggregator that monitors 
 
 ## Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Third-Party Outage Monitoring for IT Teams - A Complete Guide](https://blog.incidenthub.cloud/third-party-outage-monitoring-for-it-teams)
 - [Product Update - December 2026](https://blog.incidenthub.cloud/product-update-december-2026)
 - [IncidentHub Early Warning Alerts - Possible Outage Alerts Before the Status Page Updates](https://blog.incidenthub.cloud/incidenthub-early-warning-alerts)
 - [IncidentHub HaloPSA Integration - Outage and Client Information in HaloPSA Tickets](https://blog.incidenthub.cloud/incidenthub-halopsa-integration)
 - [The November 12, 2026 Microsoft 365 Outage](https://blog.incidenthub.cloud/microsoft-365-outage-nov-12-2026)
-- [The October 20, 2026 Google Cloud europe-west2 Outage](https://blog.incidenthub.cloud/google-cloud-europe-west2-outage-oct-20-2026)
 <!-- BLOG-POST-LIST:END -->
 
 ## Social
